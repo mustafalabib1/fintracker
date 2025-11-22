@@ -1,17 +1,8 @@
 # FinTracker - Expense Tracker App
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-
 FinTracker is a Flutter application that helps you track your expenses and manage category budgets. It provides a user-friendly interface to enter and categorize your expenses, giving you insights into your spending habits and helping you stay within your budget.
 
 ![FinTracker Screenshot](screenshots/fintracker_screenshot.jpg)
-
-
-## Download
-
-You can download FinTracker from the Google Play Store:
-
-[![Google Play Store](https://img.shields.io/badge/Download-Play%20Store-brightgreen.svg)](https://play.google.com/store/apps/details?id=me.nafish.fintracker)
 
 ## Features
 
@@ -58,15 +49,7 @@ flutter run
 - Set monthly budgets for each category by clicking on the category and entering the desired amount.
 
 ## Roadmap
-Check out our detailed [roadmap](https://github.com/nafishahmeddev/fintracker/blob/master/roadmap.md) for planned features and updates!
-
-## Contributing
-
-Contributions are welcome! If you find any issues or have suggestions for improvements, please open an issue or submit a pull request.
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
+Check out our detailed [roadmap](https://github.com/mustafalabibl/fintracker/blob/master/roadmap.md) for planned features and updates!
 
 ## Acknowledgements
 
@@ -76,4 +59,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Contact
 
-For any questions or inquiries, please email us at [hello@nafish.me](mailto:hello@nafish.me).
+For any questions or inquiries, please email us at [mostafalabib2004@gmail.com](mailto:mostafalabib2004@gmail.com
+).
